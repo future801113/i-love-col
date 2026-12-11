@@ -1,87 +1,337 @@
 {
-  "last_updated": "2026-12-10 21:31:27",
-  "total_count": 15,
+  "last_updated": "2026-12-11 22:01:41",
+  "total_count": 45,
   "categories": [
-    "科技"
+    "娛樂",
+    "科技",
+    "財經"
   ],
   "news": [
     {
-      "title": "AI威脅暴增4倍 全球資安人力荒催生新型職能轉型 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPSjU1dEFKYUNFcXNSc0RLMWFWZVRrRVVua3VhU3duTW1ybzU2c09zc1pwUnFoczFkYVMzX0hQY0FEb2JUaEoxemZic3Q1UkxYQ3h3WjhPVnZ4anFPYy1PVmpYVUFDV2NHWW9PTmQ0Qllla2hqMDZzZ241MGY3MnJULXpIS2pPbmJ1aDNDS01UOEk0UGM1X0R2SUZGWlRZcGxJbE84Qm5pZTVPR2lxUS1mWm9YbGM0UHFTeEIzMkc1VU16ekg4TGRKYnlZdXhGc29qNXJUZDgwRzdNSGRsNDJlMGpaNGpkNHZDbVpKVFF1RUs2V1gwVHd0RWlLdnozS19Fb3c4OEZtUGFzbHZ1Qng0Vkp3aGZyS3Y2UlJqVm4xX1Zpbi03VkpfZjJGYlVjUFUxZ0NDcEs1VnoyUUFTbzZHVGFDMjA0dmZXSk5ieTVBZG9KSmRCMjJvSVlrNA?oc=5",
-      "description": "AI威脅暴增4倍 全球資安人力荒催生新型職能轉型&nbsp;&nbsp;商傳媒",
-      "published": "2026-12-10 20:46",
+      "title": "2026台灣AI影響力獎「標竿AI組織獎」｜行政院人事行政總處 - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HcjdfbURmZElwTzhNa2VWdlBiei05aGV0dUhpNDFGVi1VRjRnUjgtZi1uU0pOa2lSbWxtQ0tiVDFvRzc5QWROOHdJYU0wUQ?oc=5",
+      "description": "2026台灣AI影響力獎「標竿AI組織獎」｜行政院人事行政總處&nbsp;&nbsp;天下雜誌",
+      "published": "2026-12-11 21:24",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "民主黨明年接掌國會後打算如何監管AI？ 參議員華倫全說了 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWGhnRDg2eVFjaFcxZ2hzbUNnTVhjSE1Qakg2Z2p4ZXpMVlp1LUNhS2dPdXBNOFprdW8ta2ZBcDZtRXB6elpLaXZsRV9sLW5h?oc=5",
-      "description": "民主黨明年接掌國會後打算如何監管AI？ 參議員華倫全說了&nbsp;&nbsp;UDN",
-      "published": "2026-12-10 20:23",
+      "title": "台灣主權AI聚焦小型專業模型 政府帶頭採購助拓市場|臺灣出場 - 僑新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ILTdxM1ZONmVqOFU5REk5NElfc01CRUgxNExEb2lSRV9NOFQ0SnNyTFBSQkNRbVRNNk9HeE5yTTVoWVdwSnV4b2lWMA?oc=5",
+      "description": "台灣主權AI聚焦小型專業模型 政府帶頭採購助拓市場|臺灣出場&nbsp;&nbsp;僑新聞",
+      "published": "2026-12-11 21:00",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "台積電上榜！外媒點名「這5檔AI股」2027衝上顛峰 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdE55SUdLZnRHYXg0VWVJSnN4bW1rZmplV054WXhJekV0X1N3MXhfYWF3Q0FYV2p1RF9sYkdVMHVPQzdxZE16RUtCemlJdTEzVzNRb05CYTRWQjBrTHNjSzZZRWRhRllYNmhSd3NZU3p2bVpHd2Z0MExGSFU0MGFwUl9vaFRpMGtrNzlGTmxhMlE5RzJOd3dmVWNqMTZ1MUI3WlBxWkVNYUFCRldYZzBkZUUyU0VFNjhfQ2JPTWt0TnJ0UWJzUW5YQ3R6Y2hHdlZUYmNyTmR3ak9EZ1hvNTh5ZlczYXBEZ3FLY0JQT0hnbkxwT0JSZzRhTDRBd2dJOWNQR2VXS2ktUGdhU2ZFY2xEVWVKS29Sa3g3Y01NUDNrc3cxZUtUb3JZdQ?oc=5",
-      "description": "台積電上榜！外媒點名「這5檔AI股」2027衝上顛峰&nbsp;&nbsp;Yahoo股市",
-      "published": "2026-12-10 19:54",
+      "title": "鴻海偏鄉AI扎根計畫奪金獎 助學生接軌AI時代改變未來選擇 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iMVp5ZVdSdlBxdklwbzJUcG5hblJnRkxVS2NVc2VlbVZhQXRRMHB1TnNvS19jNkM5bkFqaEFXTVFmSDNtY2ZwODlTNU5rQWRheFd4V3gwMDhpdTBhVk9V0gFkQVVfeXFMTUxxUTdYM1h2cnZSWW44ZUQ0TGN2ckhxbHJwazNwMkxURFBlblgtT01QX0E5b2p5aTJqTEk0ZmFVUTY0eWFuaGs1Q0tFYzVDNlRnVlJiclJqRlpKdGNYb2o1aWkzVA?oc=5",
+      "description": "鴻海偏鄉AI扎根計畫奪金獎 助學生接軌AI時代改變未來選擇&nbsp;&nbsp;自由財經",
+      "published": "2026-12-11 20:57",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "AI 代理商機大爆發 研調估 2030 年貢獻生成式模型半數營收 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPSF8weHlHaExGUWxRdDk1NklTS21OZXpyeFBELVhXQVlFVnNuY2lVaVpoZ1NYRTF4cVpYenptSXBKSzdyWkprRDBuN0hILXYzaEpkeHc5NEt3Tk92Qk1DazV4VU5NUjFQT1Baa2FWLU43RDZ6VTdUVW1teG84UVBlTUtoTjZXRmduMVF3eXNVcjl0Z1hTRlNfVzNmTlJXaFpQN3BwRXpTeklyNjd6c3puNGxDNkYzS2FBT3NXSTVFelRibHlpWldLWXRFZXNScmhHSk45WjlBaGlsd1dIZDVBYUJINTdBMTR5QW9hakVTRkxGMUJieWdqUl8yUEQ3UTJxSExsanpoYzRnWEY5UUpYT0hva3hYX1pYYzdGbldfeldCb0xFT0tkRnhVZHlMNDA1cmZKYWxRajgzOFU3bm95QTNlZzE3X0luTEJpVmUxUWlMQW5sSXhQVC1FcHR3SDRlYnROWHJSZ0w4TUlHOTNVdQ?oc=5",
-      "description": "AI 代理商機大爆發 研調估 2030 年貢獻生成式模型半數營收&nbsp;&nbsp;Yahoo股市",
-      "published": "2026-12-10 19:07",
+      "title": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大 - 公視新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hTE9NNDRaYUZwb2p2bHB3S0g5TVFqYXJoaW5wQ3AzOFFWVjlUbEJwWG9XTVltODlzX2ozNFlFMURQaFQtbkl4U0pXV1FBT0U?oc=5",
+      "description": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大&nbsp;&nbsp;公視新聞",
+      "published": "2026-12-11 19:56",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "AI與晶片需求推動 日本大型製造業景氣連兩季樂觀 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13c19qa0JVa2laOHgyNUZmbmttTUVHR3IxNTU5N3lEanJLNVZVOWRJa0dseUJ4SnFXaWRlWWlRX0JYOUlQMEtkRHRTRFMxcFk?oc=5",
-      "description": "AI與晶片需求推動 日本大型製造業景氣連兩季樂觀&nbsp;&nbsp;鉅亨網",
-      "published": "2026-12-10 19:00",
+      "title": "2026台灣AI影響力獎「標竿AI組織獎」｜玉山商業銀行股份有限公司 - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmMTd4ajBwYWlvS0x2dkxEN3JORVdPeHZ3UnlNT3dqTnR2X2tEUHNaTTRVRkc4VVFVMmR4T1h5RDFTY2Q3WTFPd3U1SERndw?oc=5",
+      "description": "2026台灣AI影響力獎「標竿AI組織獎」｜玉山商業銀行股份有限公司&nbsp;&nbsp;天下雜誌",
+      "published": "2026-12-11 19:20",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "技鋼啟用旗下首座AI算力中心GAIFA，跨足GPU算力租賃市場，下一步鎖定桃園以南布局 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOdDkyU3VXM3RjcFJqNW0xRHNQWWk5T2Y1UnA1azA5S1V1SDZoMGFwQUVZdUtIZkZDNEU2eG84aFk3Y1R2SkdzTUF5b2pWdw?oc=5",
-      "description": "技鋼啟用旗下首座AI算力中心GAIFA，跨足GPU算力租賃市場，下一步鎖定桃園以南布局&nbsp;&nbsp;iThome",
-      "published": "2026-12-10 18:54",
+      "title": "AI恐帶來災難性風險！Anthropic執行長點名黃仁勳等科技巨頭：根本不清楚AI產業本質 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWU9iQVJSOHktZjhQNnhTVmVIM0xuc0lNeGtRdzRNQ3hBNjNRalV2ZVJzNEFob2VZMkI3U0RFS2ZrY1FobDJmbkRyRkU0SXZjUmJOT0NnVTRMYTRGMkFCdWlRdXZvVTNNNGY5ZTl5NWRqOE83VXVRSElnMjFDM3Rhc09Qc0ROZEtuMm1Bbm04QmFxUVRvN2NpdlhIMmQ5RlEzMmplVGpZWlVqcDUxUGllcUFNbmhzRmoyZUowaUF6NzdmTGFCQVZveTlYLWtkS3JNWUM3VzJUbkczZ3hleWVSaWRNYXBEcVFwV2VnaTRmQi0ta3MwQURraVdsazAxZ1dDSWF4UnB0N21OYmM5OWhQWWJJT1ItZFdvdWljQzVXQzN1T3JZcnhTZ25VVlR1eHhoWGtibjZjOVdERUowQU14SjVUb0JGYU8xUTRmOF83M2lTVmM1WnJwSGR2Ym5GM2pFWkZXV1IwNTFQUkJvcnJnOEhLR3JzZUE2cHRsZl9JNWFyMV9NT1JLcWZaNDJ1WEJKVVhMN3FlMlFyWTRuQ01wYVVQV3daWTBvSzk5c0lvbkNCMmdybE11ZlJpSzFHd3p6VVV4X2Z6dUU4OUVvQ3Q5U2xOZGhRX2M?oc=5",
+      "description": "AI恐帶來災難性風險！Anthropic執行長點名黃仁勳等科技巨頭：根本不清楚AI產業本質&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 19:15",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "迎接AI搜尋時代 新技術讓網頁自動切換人類與AI雙版本 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQVU9QZUV2dmw3Y3YzcjlaYWxQRnhITFA3NV9FR0VCbnhSZk1mS2NENUVIang5UmRNcVVuUjJiUDRraDlkRzlPRElDdWdBQkdMMy16dndNSUMxb0ZPV3ViVXd0YTduNy1NWVdvbHdxR3VYTk1tTW5BVnJIOEZrdUk5alBCWENDZGhjdVJhNmVyOE02TkVNWThkZDREV1RaMnRya2JIaFBFOWoxR3l6aWstSVVVd3FpZ0c4VjcwdzczUnJhSk9LNFNyOVBiSFB4VW94TmtGa1I5R2lCUi1SemhiLXNlWldMWk81NEl2cDhrb2VQYVVJNzBZa2dCQkRhbE9vLUxNbkptb2k1WHQzOVRfUjNJQVJzMFIyZkFQbFBhN0JBcm8xa3Jzcl9aUThJWm5YY0otTDcyTjM0dUxTeUlzTG9UVkVLZ0oxaGo2eWdzMl9aeWN5YWFKczlFMnd2V2ZkazA1VDdzMTRrdw?oc=5",
-      "description": "迎接AI搜尋時代 新技術讓網頁自動切換人類與AI雙版本&nbsp;&nbsp;Yahoo股市",
-      "published": "2026-12-10 18:41",
+      "title": "捲款近百億照買這幾檔！「這金融」獲投信斥資10.2億奪冠華通前11月營收超越去年全年慘陷跌停仍獲力挺 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxOZm03ZUpUZXhBTU1TS3Zpb3Nfa2RGOElhVV9ORUtkWTVlb2Q4Q1hWQVhOVkJCQk9qelNxWWdMdXdtT1pJWXpCaFBERE1FTEYteWdldGl0NnJnMjBQQU9SYms3cURJc2wybFdrUkdLbGJablpKaVBmcHdDT3hrbXFzLWdiZ0NINGZxNXN1Yk9KME5RRVBycUFFSVZiSUdPbUxsN0JVUXNmT1AxUzcxc09NM0hIN3dUaUhnbnFBbHpLOG5vdnRwRnNiWW1INGJaRC1pSDVjcUFlQngwOW1xVTRfcE9EMHZWd3dHVnpobU95dHFMQlJoWUlDd1VTU2VKSlNRVDRUUDNPMExNeml6dWtTcUhSdFQtZ0IyRlIwOXlQSTRMZmthRC1KdEZoYXZ1NDRodEFiWldGZG9Fa2xDZUZTWFU1djQ0em44MkVUdmhodk5lWTM2aGo3UzFlV1dfUjI2TEswNzJYX3Z4U3NqaENwNGEyZVB4VXpLV0ZaREdnQnV1bDA1LVpubHRucHJ1cTVMMmIxVE95dXNXSk14bW85d2p4OUdldzVwaWFHek9qcXhtbTBJSFhiQ0Iwem5UVjJWMjN5cEhhc2JTdnZOeGpOUDV4YzlFTGZGTDluUHlINW1pdWMwcTRxd1Ffd183Tl9WMVJBWWxfSFNRMWJ3VC02MFQ1SDloQ2NwVUFEbjJkNWlXR2luOFJrZUJzcWkyLXpzTVo5Um5wSE93Rmh0ZGNyUmxiUnBDQkZ4TVM4VXdIb0pZSng3SldWUXdpUTU4VnBpUl8w?oc=5",
+      "description": "捲款近百億照買這幾檔！「這金融」獲投信斥資10.2億奪冠華通前11月營收超越去年全年慘陷跌停仍獲力挺&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 19:00",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "台股會跌回32000點？ 他曝3大理由：安心待車上 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZVdNTGx3Sk9OT0llaTNjQ2cxRkVYT1RWMmwyb2MyODBRbDM1cU5KSFNWRFVrY1VZam9ySkh4ME12WEdlZDJFa2ZlX1lZZ0hNZXpIel9hZGtDMU92clpOVGxSakRvSktNT0pMMmlDa0h5TVduUWZ1dU9WcVNVVUYwUTI4VzhlcElZNUlYaERyWHJ0T21HZjVodXNLR3Q3b0diVXdjNGlMUG9OSDE1OU9qSjJDVWR2ZDJnd3kwcGcwWVlzMEstUi1pLU5aVGtVQ1BOLWo3bzZ0dlZHTE9kcXRBSDFRalBQU1JxV0NibGdDcmJOMzBET1BGZUFsOXZjalJYUWs2NWVxa1RUSHhZYTR5dU1ybE5FVDl5dXM1cVlHTVljZmE0anc?oc=5",
+      "description": "台股會跌回32000點？ 他曝3大理由：安心待車上&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 18:45",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "【即時新聞】環球音樂集團(UMGNF)攜手淡馬錫斥資8億美元，鎖定大中華音樂版權 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGp2N2pMNm1mS0U1d09YWEZPM2UzY2E3dkliVXc1TXFjUkFzTnFQRUV1UnczX3hVcGhQRUFrTld2Y1NEZ1FRX1VZWXZObmZ3MXFSb0U2YkhhQWpoazJuSnBhSlNCc3JFekMzZ3prR28wUUV3NXNTQzVxTHh2RXpadHNndEM1c3FKeG9HS0xhLWk?oc=5",
+      "description": "【即時新聞】環球音樂集團(UMGNF)攜手淡馬錫斥資8億美元，鎖定大中華音樂版權&nbsp;&nbsp;CMoney投資網誌",
+      "published": "2026-12-11 18:28",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qZkdSOHA4QWdROWlWZlRzZ1VqQ2FJT3JUeWwyMklaeGpLUURRVEQ3MExLMm5tOE5GUERiZEpENjNwb0JPVGFvdC1VbDA1QQ?oc=5",
+      "description": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口&nbsp;&nbsp;iThome",
+      "published": "2026-12-11 18:27",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12aTREZEp0QmlNc0pXZWpiSEtOVVBrNjdXYnpBN1R4b1ZjQ0tPQmxsNlkyMzRObC1PSGlwSTR3LWlvNE5MVjB1b3NVOG5xQQ?oc=5",
-      "description": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制&nbsp;&nbsp;iThome",
-      "published": "2026-12-10 18:24",
+      "title": "2026必看電影推薦！《愛你至死不渝》、《黑球》、《沙丘3》、《復仇者聯盟5》全球10部話題強片你看過幾部？ - Vogue Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fRFNFLUpjQ096aHJnckIwOHI4MllqNldOZGhjU2pOSkJPdnhkYmFxZjRMaENSQ0JqNGJ5MlFOSWhycnJCWlNxSUd2Z0U0Yk1fbFdHOFpvX3FjbzY4SHhmWkZuTjhUV2g2ak5aMU16WV9CaHlrN19RVmZPOHl5anM?oc=5",
+      "description": "2026必看電影推薦！《愛你至死不渝》、《黑球》、《沙丘3》、《復仇者聯盟5》全球10部話題強片你看過幾部？&nbsp;&nbsp;Vogue Taiwan",
+      "published": "2026-12-11 18:22",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？ - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5",
+      "description": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？&nbsp;&nbsp;BBC",
+      "published": "2026-12-11 18:14",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "PChome攜Meta Muse布局AI電商 購物「選得快」又「送得快」 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YTnU2UUlkMUVRRGxzZEpha2M1MkV2T01ieGtWeFBEamVTTmt0aU9kUkJKWTJFZ2dUMmhsMjFtRi1HcEF5aEJWY2lZRjZpV3pKb1dxbkVad195cnBlRHVyQXVLZ0sxVkxEZTVwLU1pME1xYXpBY0hoV2c1SQ?oc=5",
-      "description": "PChome攜Meta Muse布局AI電商 購物「選得快」又「送得快」&nbsp;&nbsp;財訊",
-      "published": "2026-12-10 17:52",
+      "title": "《大衛像》都已經500歲了，為何Netflix電影拿來開玩笑還會被告？ - DQ 地球圖輯隊",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE55cEhpbkx4cHM2MTItUlNDOEliajNxQUhJUkF0M2tLWURDOXFKeS1nVy13QXBWd3AwSXBRN1hWZmt6dEE?oc=5",
+      "description": "《大衛像》都已經500歲了，為何Netflix電影拿來開玩笑還會被告？&nbsp;&nbsp;DQ 地球圖輯隊",
+      "published": "2026-12-11 18:11",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "夕陽餘暉搭配音樂搖擺 安平航海城舉辦「白色音樂會」 - 中華新聞雲／中華日報",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBncHkyRDB4cS0xNkVkanFCZGRjcDlYUGgtU2hXSXNxNko5bUhlaHhMc3hLa2w2QnFUZHhfM1NYVktwQlk4LUQ1M2NDUG1xclVRQ0E?oc=5",
+      "description": "夕陽餘暉搭配音樂搖擺 安平航海城舉辦「白色音樂會」&nbsp;&nbsp;中華新聞雲／中華日報",
+      "published": "2026-12-11 18:10",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "遭控批准 BT 下載盜版音樂訓練 AI，音樂巨頭再告 Anthropic 並求償逾 32 億美元 | 科技新報 - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGY1FqeUxYTG1pcFhCNjVIeGpRTDBjdFVCeHZMRFNUeVJvV1V2b25iUXlNcFNPSjVSVWtpVzFvaGtLekkwM2VpRk1MTllSekNiR20wSnNn?oc=5",
+      "description": "遭控批准 BT 下載盜版音樂訓練 AI，音樂巨頭再告 Anthropic 並求償逾 32 億美元 | 科技新報&nbsp;&nbsp;LINE TODAY",
+      "published": "2026-12-11 18:05",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "43萬股東看過來！第一金前11月獲利293億元 每股賺2.04元 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOLXNPOHZLckRPUktaOVF0RUN4ckxfeVZ4Mnp5MFBNa3BSeFR5d1NKU2JCQUpKLXI2MElrb29DclRLSC1HOTlCai1VR1hXU3UxQ1ktVThFSFJKMlJwUGxlUFNZRkV2NWZsXzZBWXlXZXlMU0tyVmk2QzZZSDFTejB1M3pUSDYyenRUaVlhTVV0QTJoeTZhWDdDLVQyYlM4YnRrRHA4S2JWNkhXbmR5WUFROFFhM21fQTMxdlNQZ1pUYy1qWHYzbno4VXE5MnZzVjZqS0lVRkZLM0tvRkJiYnduS01WbTQwQ3ZBMmE1Sk0yRzZscGxvTkdHam1BVEhSOW1fbF9XdkY0bzBaX0VMWm5IVk5WN0VybThYQTdjdEJjRzFlTHQxVU1pVGdoTU41a0FuNkRYMzhueEdKRDV1ZTlicnRCS1hITDVDdTNCb2FZS0I4VTVlYnVGbmhn?oc=5",
+      "description": "43萬股東看過來！第一金前11月獲利293億元 每股賺2.04元&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 17:56",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "【資安日報】12月11日，中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大至近300個組織 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTOEVRVmNBWElLYkhaZGxEV3VKSmI5R1A4cEd6aUpkajlDQzdiZ1Q3TFk2MmJmOUt4WWNJZHRYbEZSNUI3S0hIZ1I5ZUJ2QQ?oc=5",
+      "description": "【資安日報】12月11日，中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大至近300個組織&nbsp;&nbsp;iThome",
+      "published": "2026-12-11 17:51",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "AI浪潮再進化! 2027科技股聚焦四大成長商機 這檔新標的引注意 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQalExT3VBcGlFME83bGtuQW15ajdFdlBQcDdhekpKVTdKbmtablEzOEFuWXA2YWliSTFOemdueTVGamFJb2M5ZjA5alpXMnRQUmJLQ2I1RlRVNTRwY2ttbHg3RGlmRFZKUEI4Y1RhS18tbWhoTExXMk9iTUNteFFzUU54Q2ZlUU5PNlVOVkgxM0VvM1p1dktTZUhsUWsyT2xmQ1VRQnFKczIxVGwxMVJjei1GaVJVQWxOWlFnV0QtbFlxNHh5YjRMcW5ycmh2WWxFckdJRmhvMHc2YVZTZ1pQeGNPYVdmaFhnQUREbDV6SU9jblJQSWZtZHVzN1RyRVZ6a19kUm41cGw0SWo3azZEc0lBTFBhV2ZjUkJaR2cxbU9aQzdyanNFZWRveVZ5cUE5V1p1akM5LXFpWjZBVmNqbndKSVh5bEQ2VEZOZEpPNHM2WVdJR0tHeFZJcG9RbnhVQ0R2TDJaQjNHemFXSktJME5KYWwtR3oxRlFzWGhkc2Z3T0cwdVE?oc=5",
-      "description": "AI浪潮再進化! 2027科技股聚焦四大成長商機 這檔新標的引注意&nbsp;&nbsp;Yahoo股市",
-      "published": "2026-12-10 17:24",
+      "title": "上櫃11月慘業出爐！金融業營收連2月為負 紡織、油電燃氣也衰退 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPOEJoZWFZVFV4VmhGaHV2dmp4emxxQkJmOEtrRlNLaDhrN3FVOEFMQ3I5NGZYOFFSNVBKY2JVbllibVVUWWk2TVh6b0VfOXpQV0N5Rkg2cTBPQU52MEtXVmZXa0Rnc3BTMkN3cE9HblNDNUZud0N4STc0ZnJfSTYydzIzN3JvUndqSnVTMndhUjhYMWpsZ1ZxX2xKaHVXMEFWZzlVUThJN1hiMjVHaUFnV3FibmFvdVA4TGdETFd2UVc1S2VVRlRjV2luWE9tUTdLWFVtMnNTZ2Yzc2NVa2UzMUZnaWppbU9ETVdfTzR5N2FpaHZYT2ZZSVlHOHhlbGFMMkN5dEk2a2x1azVrOWhscmpTTXJmTFZSSWcxTmV5ODNzOGpVdTlzTkoxT2lJTmE3RERDOWtKSGFMWUlHbjVINXZRNzY2cEVIbjZQc2Q1UGhPX3llcUFnZllEZDA0TFM2WGRVaWoxOWttT0F4NHJaS3o5WDdTaldCOUlUOWp6bTNTUXFNcTA4ajRHM2pJSDBEcGxJVmFCVmdBYjUtRHZSbDRrb0o?oc=5",
+      "description": "上櫃11月慘業出爐！金融業營收連2月為負 紡織、油電燃氣也衰退&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 17:46",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "台股本週慘摔4149點！財經作家喊「敢套牢才買」曝最怕這件事 網嘆：重點是沒錢了 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNTUR4MmlROEtMZkw0VGFDdGY2WUd6a3RrRFdhMkJQSkwwN3U3aWc0SDVCeFV4UU9lejRPZlA4ZjF6SERCazlJRl8zajdoT0tydlZTb1RVZWRLWUNLbjBNLUljWDVXM2E4Qm9SR0RTa1NSNjlkTjd0bFR5QXVIUkk2MC0zTFpoQzdCT2FkZ1FjNkZOQTBDbVVSQVhtbmM0ODNFakxISVFfNFEzWmswc2RVME9yX2hXbmx1LWl2VGZoQ3k5b0dmQ1lLX2tpSlhyeFYxMnFzU1JBQVlpVl9uLWdoUmh0MUpGRUthWWtrZndtY3hWeUUxTDQ5RHJfeVVfb1Jfcm41VGh0cy1jcFZLclRteTRlTTJ0MXpuWXVWeEE2Z2VXekpPajNLVkNQZ2Npc3ZMRmJUSW1FLUpWV3dNdmNOZHhBN1p5M2ZFUlc2MkdSbmN6b2V6YnRDU3paX1RpXzdESDU5MGhEVTVnNjduYUlNRE84eVR3bnJPQjFRcm8wc0xRN0lxeG53S1puc3cyVjhBYXc?oc=5",
+      "description": "台股本週慘摔4149點！財經作家喊「敢套牢才買」曝最怕這件事 網嘆：重點是沒錢了&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 17:35",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "百老匯《芝加哥》音樂劇2027台北、高雄登場！30週年巡演、12/16早鳥票開賣 - ELLE",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJemRvTnlRQl9jV0kxa1VfM2RMWlo5bWV4NTNIVXB0dE8tZlZ3VkZnTUFMMGFpRnNYZUJFNUliSTR6RlltWWJXMHFuUjNuUzlsdEhGbjliQmFHamhpTTRxV0NMY3RjSFlIenhFUFhXeWZCRkk?oc=5",
+      "description": "百老匯《芝加哥》音樂劇2027台北、高雄登場！30週年巡演、12/16早鳥票開賣&nbsp;&nbsp;ELLE",
+      "published": "2026-12-11 17:08",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "全球股市為何全面跳水？ 這3大利空是背後主要元凶 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYldJN1hKdGJlYW5SVU1JRHp3eDNtUUlSOExYODRybkZYbnc2NVlFWFVTc1pzUjBTUnVwaGV5S0FzWDJ1TFFxTk8zX2dzeXF0enczUzAyR1FFYzdqR2poMUIxT0VKNzdpZG13bEM4UWY5SGdJSlVhTUJ1WTNBeFpSZTdENHd4VWtEM1JZRFRaM0RvN3FFXy02RkVVRERxdnNFQzhjSGJpb0NXYVhPSGNDYkZscDdPOVlyZGtuVFFzTVJZSHB2TVZJNFVwV21mXzU4ZC1POWd0YnJlczB2WllRT3pNaUJWNTlLTEF3YkR1QlV4ZlRVNllFM2EzMm1xNGxBSjk1ejJ2ZkhqYThTZldxa3hnQjVIcFpIZm1sdGl2VzFzcWlaVmxnUGhkNERvcWZINU1OOEZUcXZFNUt0a3NkZVJTQzlUU0RERlYwOGctWkdLc0Z3MEhEempB?oc=5",
+      "description": "全球股市為何全面跳水？ 這3大利空是背後主要元凶&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 17:00",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "連Meta都難借錢！馬斯克直言AI債務危機「已經來了」 預告新型雲端商爆倒閉潮 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQVGs0d183OVRXRHJucWF2djhmT3dZMEFCNm5tT3ZlSTNhY28tc2xFUHhZd1NGNHMyN0ljOEI0enU1S01TZnBHWi1jLXRuQlNaMXFoXzhPeHJJSUt4ZkpiVDJ2Um9JUU9GY1VSRndiMXlaai1KMEFiUkVJLXVaTnN2SGxuRmx0RWhDSEx4ZHBtMjZIUU1iZU56V0NvbHFoOEhVbVg0dUxPaWxVbXJic1I0T1NnVEc0LUg4TXkxN0gzVTUwaTZuNUFaeDlSN1dWRExYcENfTDJpSmhKUlFoQ1FBQUFSYVFDaXNnWU9mTzdCcUdVN1Z3bzVWRnpSRzlNdjc5cGY1dm0weU0xanVmSFJITXJOSkxOb19rbEJrWk5OSUpFN0ptQWd6R1cyeGdGbHhYYkNLc1RzQ2ZqbVBkY295N0RkX3dBZ2YxMXFFTGkwRWNYZkUyR3I4eGVWSExyeXU2ckwwUmwzamRDNGdwSlZjRUxNQnEtdjZqR19fVm1PWGxaSVVoZU1KOVowLU9lR0JoVEF2YmRSeWZNWjVwLTY1Zk1CNF9kWFQ1LTFwT05xeW5nX01LUVRXYXNlSGhPaFBSYjRJ?oc=5",
+      "description": "連Meta都難借錢！馬斯克直言AI債務危機「已經來了」 預告新型雲端商爆倒閉潮&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 16:56",
+      "source": "news.google.com",
+      "category": "科技"
+    },
+    {
+      "title": "房市冷股市跌！他問「投資什麼才能賺？」網不挺：沒賺怪誰 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNc1RoaFZHcTJsVmx4YV8zZThXb3Q0UUdQSjJVdHVZOFZWN1dBUk0wMDVRTjNwVDdoUDBYTDdjX0lJNnhPcGlWQVdUbklvMmd1alV2M3BsVkZXYWJqclIxWGRuSjIwemZXYXZnbHJ1RGo2cGNGQlpnUjFGTjFQZ1dELUZsWTkzeTBhS2F3LVhJNjVYRzJIVEZJMTlEREM3MWNObHF1U0tQWHkzVzFVeVJDSlRnc0txWkFBU0VudXJSZWFPRk1EMFVidzV2b01YRE8xbGdLTGdRbGttY1BlZGVKbGlKamR5bE9qeFU4M0drZ2hjVTlJaHBodmZENm1SMml5WU0yQXdWbVR1REo0ekhkd0hPcHZKY1FoLUxHdkxKcUtYX0ttOEs5Vko2bWdNRnozTXlBc2kzVjdmMEhfYU1DUGg0MWxLR0RiRndqOFJVUG5ieFNMLThGNFRud2FYLTJhSHhTWGpMLUg?oc=5",
+      "description": "房市冷股市跌！他問「投資什麼才能賺？」網不挺：沒賺怪誰&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 16:52",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "新北耶誕城12月音樂派對開唱！ 人氣歌手接力登台、彩排歌單搶先看 - 花花日報",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jNTR0NnRyWUIxYWJSZDF3NEVGekVNeFg5MXJIR001b2NtczhJTmFMVDZJc1pKQUJEckdLM0pUd0ZTVDZLb0lGbnduTkF1ZklVVEhxNHBzZWI0U01yczNQZHNmTWlvUHdSVDVLX2RSRQ?oc=5",
+      "description": "新北耶誕城12月音樂派對開唱！ 人氣歌手接力登台、彩排歌單搶先看&nbsp;&nbsp;花花日報",
+      "published": "2026-12-11 16:35",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "台新銀行冠名贊助 百老匯傳奇《芝加哥》音樂劇 30週年巡演登台！ - Play Music 音樂網",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zZG5TV3dJYVJNdV9adVlJakg4SmVYTXphYjdRMDR3bVg2OGVndVJaNTZvUDRZR0xNRUExYW5raXlfajdsNjFZcjhzRmtJWFNNTFN3RWY2YkFvOVdZRm9YS0sxTFhtczI1LWl1SXhKdjAwZw?oc=5",
+      "description": "台新銀行冠名贊助 百老匯傳奇《芝加哥》音樂劇 30週年巡演登台！&nbsp;&nbsp;Play Music 音樂網",
+      "published": "2026-12-11 16:21",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "2027年中國股市 渣打：耐心仍是關鍵 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRzR5cENpQUpKRU04OHMwSjh6ZG55cG1KZ0J3TFZMdEZLV3dOQy0xOTI3OHJ3aDltMDVSUElDY01tdEdXY0RPczgzbVJETW1YclhYU3Ria0Jzd09zZnNZaUx1WVhRTkNyTHlLOXlORVpZRHJjdmE5Y1U4bEhjb0Eza2M5RHd3dkFhdWRxYjNLaUZIVF9udnU5a0FHeXhqNF92dGdYMUhVYXdTcDJLdGpjZXh4MWhyWHZabGZHcGZmbFFLR1prS3dTZE1Ta0c2UUl6eW5lbjh1RktzZ3oxN3NSWG9ua3Y2NE1qQWxVYV9jN1VVSE00eGY1dVJqUzRwN0U?oc=5",
+      "description": "2027年中國股市 渣打：耐心仍是關鍵&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 16:00",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "防制人口販運 移民署辦電影欣賞會深化人權意識|藝文臺灣 - 僑新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Zdml1RTdUcXV6QkNqTjdLYkhVSl91VHBQSGk3cnppbXZyZXlUTnp3Q0kyQkwydG44M0h5d1A0YXVIRThNQm8wcU55cw?oc=5",
+      "description": "防制人口販運 移民署辦電影欣賞會深化人權意識|藝文臺灣&nbsp;&nbsp;僑新聞",
+      "published": "2026-12-11 16:00",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "以畫筆譜寫88個音樂故事 侯文欽老師畫展吳園公會堂盛大登場 - 台灣好新聞",
+      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNY01HWlhBQ3NXaVFEZ29qNUhRY1NFMlZZTEhEUGswclk4RVVYU0VkMnZqMDdId3dObjREVEwySHgwT1R0dGo3eXlIdjlLN1R2Zk5GRTV3REwzYUtydjZGakJVN05nVWNMTTNYaXV0aGVreDlYWDVNNmZwOVJnMWdTUzItajdsYTBWUUN1ZHFaM2pFb0VrdEhSTEQxMjRIR1FjT25TN1lFdlV0MWRyT21Vc3NXMTBTb3U2TVJnamFxSERvM1pYRmkxTW5BdWVKXy14WnhaRWpReWhadUg5XzFEZ211aGNBUjRYc1VENjBuNXRvdERGUFhEbWhMdmgwRWxJR1hvVEZ3ZU1ROWx4TmRwZjJVdGFPeFdJMFEwYkRYYXAySmY1dG80bnh4Rmx2T2oxN1k2elVCYWp5bXFxWW95czl2UXgtVS0yRUQyekNEMGdxdUxObVE4WG90ZXY0SnMxSjVUOHV6YzBpbm5TeXNUV1loQU1JRmpSTERTRmM5Qy1tbkZtai1rMF9tZHY?oc=5",
+      "description": "以畫筆譜寫88個音樂故事 侯文欽老師畫展吳園公會堂盛大登場&nbsp;&nbsp;台灣好新聞",
+      "published": "2026-12-11 15:44",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "台中流行音樂補助受理開跑 新聞局長：陪伴新銳歌手成長 - 臺中市政府全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rcU5Vc0dWSmJ1OFNvV0hlRXl3Ynk5bkZ2LVVZVVhCdUhudU8zZ0wxTWJaNmdsOThtVndaMjhFcUJlTVpZbVdSR2JkSjZmWVBfTWc?oc=5",
+      "description": "台中流行音樂補助受理開跑 新聞局長：陪伴新銳歌手成長&nbsp;&nbsp;臺中市政府全球資訊網",
+      "published": "2026-12-11 15:37",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "淡馬錫攜手環球音樂，透過海峽音樂投入8億美元布局華語音樂版權 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FR202SElvT3NKRFo3cTVWa0czUjdXdjNEVzNmajd1MWFaazd3RDJKWUppU1BSMlJMNDk5TnoyU1FxX0NYcWxqOTdsRm5VaXdzd1JqMFFSWTFSRmdtZ04zd3NnbkFiNlp3Tl80RW9KOWZFUmhXb25MSmhB?oc=5",
+      "description": "淡馬錫攜手環球音樂，透過海峽音樂投入8億美元布局華語音樂版權&nbsp;&nbsp;BigGo 財經",
+      "published": "2026-12-11 15:05",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "百老匯音樂劇《芝加哥》2027來台！30週年巡演登上台北國家戲劇院、高雄衛武營 - XINMEDIA欣傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLaWVONlBQbWt1Qm5JdlMtSnJEZk8xcXVnYndFdnpJUE9DdDl0TmJOUmE2OHR6bEZyNlc5eERZSS1IVGlZeXE1UUY5eDVMWm8z?oc=5",
+      "description": "百老匯音樂劇《芝加哥》2027來台！30週年巡演登上台北國家戲劇院、高雄衛武營&nbsp;&nbsp;XINMEDIA欣傳媒",
+      "published": "2026-12-11 15:03",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "AI股殺聲隆隆金融股成避風港？不敗教主點名「這檔」又便宜了明年3波利多接力- 證券 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xLVB5eWMzUEpOSmdSa2M3SXI5dG05UEN5aFF5U19XV0M1S3NfakZUQk5tYkc2RzhZdFQ0OU8wYXVKdDlIZ3V3Mm5qRWJZSEZFUUNjWTlsUXRkeEdMRHRj?oc=5",
+      "description": "AI股殺聲隆隆金融股成避風港？不敗教主點名「這檔」又便宜了明年3波利多接力- 證券&nbsp;&nbsp;工商時報",
+      "published": "2026-12-11 14:57",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfSzk0cHNxekZYTkJCN2tudXZMWElsemJEcjRqOHNTTHdEcDNJby1sTFpWZk1fOWdiR1lTWEY4ck9xT0Y5NXNDbVdmZTBYQQ?oc=5",
+      "description": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司&nbsp;&nbsp;iThome",
+      "published": "2026-12-11 14:41",
+      "source": "news.google.com",
+      "category": "科技"
+    },
+    {
+      "title": "「VALORANT」短篇動畫電影「OPERATION NIGHTFALL」正式發表！與動畫工作室「Fortiche」共同製作的24分鐘故事 - Saiga NAK",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ckdncFR6cE4wWGREQWtEUTBxWWtZd1d6b1g2a1JrTlgxR1daaUYwWHBWeVA1U1VXMVpTVEUydm9wbU85NTE3R1o2dXlBUk0yc24tYUlRS1VOQzFzZUg0U0FuU0lVVDlLQzVUSTROT1hPbkVIMmFKTXU1SdIBgAFBVV95cUxPcVJLaWJjeWU0UDNMa2tYYkNkLU9feVcxMEFBT3hfbHpFV2lkZ2dSSmRoY1IxeTRZLVd1VEN3VFRqV1l2TGFQU1FzVFRER05nTmh2S1IzREtYX19YTWZIeUZqNmpKMG53MTJ0dENINEJzMHVRdnpRcUhjLWFiOHVYcw?oc=5",
+      "description": "「VALORANT」短篇動畫電影「OPERATION NIGHTFALL」正式發表！與動畫工作室「Fortiche」共同製作的24分鐘故事&nbsp;&nbsp;Saiga NAK",
+      "published": "2026-12-11 14:21",
+      "source": "news.google.com",
+      "category": "娛樂"
+    },
+    {
+      "title": "經濟部推MIT平價防災包 \"橘色款\"最吸睛 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUkJZTEZwbHpXQkxRclo5em5YcjRkd0t3V1o2WFZXSFZCb2xvRkZ5WkpxQzR6OUdoSnplRFEtNXRsbVVmUkQzRi0zaHhzV3hleDlHaHdaSGttazdNRmQ4SFVpXzJINlJOYnFvaXhmM0Q0X0NUeDd1bHV0NVhUX05RZGlXNHJkZDdJRlZxb25mU3Y2UUlzQ0NmblZQTjhzNDBQM1pMODdDblh3aEFRM2ltOEljVm9HWEJOUjRRXzRiWDVidTBvTlJ6bTZMWkZrZElYRjNFWXpIb1M0X1I5cU8xZEJJM1pkNUk4VXBYekRJRGhZbUR4VklzTldKWFpYcDZXVTNVb1ZTb3NjekNwdlV0aVVqQl9XUQ?oc=5",
+      "description": "經濟部推MIT平價防災包 \"橘色款\"最吸睛&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 14:05",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "全球股市為何殺成一片？三大利空齊發 馬斯克直言「危機已經來了」 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rVjN4Y2FiUk9halRIcTZsQUk2R1RtRTVLYlVPY0ZBN3g5UHgwdUFQcUJRcmlfcjliLWpYMDV6eWhYR0xlbVNCeUM4eVFDWWs?oc=5",
+      "description": "全球股市為何殺成一片？三大利空齊發 馬斯克直言「危機已經來了」&nbsp;&nbsp;鉅亨網",
+      "published": "2026-12-11 13:30",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "台股重挫2100點！ 陳嘉偉揭「4隱憂」：恐陷亞洲金融風暴2.0 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQbEktc0p6QXNZbll1MXFZUHZESUdYOXRZelZiS0VvMTBqSDdxVEgwcGh2bUlsQ0pkcFo5TEd1a3h6RnA3VVZCSVV5SGhyZVZRYVVhd2N6VTlzNXNjSHlXR29BcGlmUWQtR0VKeF80NmRrbk1uNlJzNFA1bFdaUDFjb3VvTHl6OVYyZTNyQnVPNFhwUlFvVlFaOF9WdER5REtzanNWY3R3N2I0R21vZDV5Nlk3emoxYXVMQXJESkZienJFc3UtOENHYkM0UV9MS0ZNT0lOUHg1cm82a1h3M3VRZ1M2Z252ZXcybVpwVGhxU3JtMTluT2pqNDNIYTZ6bVRZZmc0Y2djN0pLWW5rRExtZHRSQ3FDWkIydEN0T081TW1PNWdtLUltOXBnRE1qQ0pRc29LQXFlN250UU5KYW5ybFQxYkI3VTgzR1hMc2Jn?oc=5",
+      "description": "台股重挫2100點！ 陳嘉偉揭「4隱憂」：恐陷亞洲金融風暴2.0&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 12:25",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "股市做多、房市緊縮 房仲全聯會轟：錢都被外資搬走了 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pR2paXzFXOGVvVVNxdnUzSnctTmwtMUM0QmVIMU5wbnNhWFBkOHRxWnNRRE5kdnphZnNZUTBwazdKTmdwSzIwUjBYbkp3TlNZT00tby1fQTdUQdIBX0FVX3lxTE5zMzFBdmdpZW5CWEVOSzRtQkJ1bXJqd3A4dzZRQVBuclBnM1hFeWdLNVVqaXhydmhDUkp6VFMxSlBqbmFqV01GMHlXUVl6NHNnR2Z3enplUXNKb3pQZ0Fv?oc=5",
+      "description": "股市做多、房市緊縮 房仲全聯會轟：錢都被外資搬走了&nbsp;&nbsp;經濟日報",
+      "published": "2026-12-11 11:56",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "股市崩跌只是序曲，負財富效應來了 - TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLW9wNUdJdE02dExDaXg0WnlmOEJITWNNY3NsT0U0V2YtT0hkUG42bWp6bmw2MjNzQ1BOSWZ5Tmstc2hFZU9mT253RzdBR1ljZTJOZk9uMWFsaEhobDVpOF9nSlNqWEdKWjh4aWVCdVRFU29id0RKNEJLUm9kMmFsUTBsSVI0NlNEbzF6dGUtcUpPUGlQNGMxSEJpWldXNFZ3VEJTRHZrRTY3dGlzanAydmpCLW8wU1RMQlJEdVNKeW81d21IaDZCZDZTQ0VGbmZNTzF1MlZfMEVMaElEWnpxbDNrcTVsVDZrQktWTw?oc=5",
+      "description": "股市崩跌只是序曲，負財富效應來了&nbsp;&nbsp;TechNews 科技新報",
+      "published": "2026-12-11 11:12",
+      "source": "news.google.com",
+      "category": "財經"
+    },
+    {
+      "title": "AI數據中心出現債務危機？ 馬斯克：已經來了 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNemNFUkpiSEpzQXRta1hybzM0LUU0SUlvYmhsZlVJVXhjcUlEOVEyNHRxSjRlenRfdmpMY2hDNlpYUzVpNW83VmNkSnZNbDdiTVNSX0VWS0VzeUIyZFM1S3Bfd0Eyb3otbUxURXJTVk84NnJBMUlpcmNIUGhLOVRGUnIzZWF1Tm5KOVcxM0pvU3A0Yk45cTMwODNsRzlfcWRhQy03U1N2bnFFU05fd0lZdUlmZTZ0bldxUDFaX0pWM0daTHQ2b0tBNTJrdXBFUHJfdmE5QW9aMlRtUmR6WG1nQ1lJNjM0dkJ0cThpeVVESGtYaUJ1VmQ3XzZlTGhjaXNjSElpdTV0UU9ZTW5lX0E1aFNNOTl0NlhzVU9YdmFiWEs5YWZ2VEwtY2VWcEg?oc=5",
+      "description": "AI數據中心出現債務危機？ 馬斯克：已經來了&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 10:23",
+      "source": "news.google.com",
+      "category": "科技"
+    },
+    {
+      "title": "馬斯克示警：AI資料中心債務危機已現 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVGZUVTZHc25vc28wbWtKQ2tjN19RcEV0SFlkb3EycHltaDk1T1M4RnBRRzZoNXhmakV0UWNsMlJnVUg5RzM2UXFYanFTN0N3T1BuMWdDdF85cnRaQU9XeE4tbGdOcHE4MjdmMFVWRXIyNkQ0OWNJZ2tzbGduUmNzeVk0elRXUjJONWYwWUtsLXhxelg1bGlNV2J2SW4wTGhfakFNSEw4cVltSFFZbG5LdGFkbDZlR1hFVHBWS2k2Z093QmtEUVRqNVJrUUxMZnh2eWVtVWlqeXZsbnVZaFFaN3lnM3U4bENNTkxhRXh3YlJOY3lzLXVsYTBVV2d3TnduUG0wLWVCeVMzTEk?oc=5",
+      "description": "馬斯克示警：AI資料中心債務危機已現&nbsp;&nbsp;Yahoo新聞",
+      "published": "2026-12-11 08:46",
       "source": "news.google.com",
       "category": "科技"
     },
@@ -89,41 +339,33 @@
       "title": "Meta Muse台灣怎麼用？AI代理申請步驟、免費額度與10億代幣領取一次看 - 104職場力",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTFE4YXNDaUlzV1N1V19sZHB5T0ZHWFZYYzdrVVhRV3l3R1hoMHo1a3JBQnpQU21uNS1uUnl4cldiRmVlVmcxX2wzbFZWS0JmOVdhYmFqY0pPSGw4SmFqQ3JHNFltUnc?oc=5",
       "description": "Meta Muse台灣怎麼用？AI代理申請步驟、免費額度與10億代幣領取一次看&nbsp;&nbsp;104職場力",
-      "published": "2026-12-10 10:10",
+      "published": "2026-12-11 08:40",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理 - INSIDE",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5",
-      "description": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理&nbsp;&nbsp;INSIDE",
-      "published": "2026-12-10 09:59",
+      "title": "AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑 台積電ADR摔近5% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPOGo5MTM3LVFVdzVLbG9xRnBzMFRDRzZzakJXaHBiRUJpNVJIM2RMeElvUWJSVzQycW9jVUtwOU9nYWE5cERTR3lyZms2VUxFanhLREtwSC1GXzdxOHRTNmZTOTNDWUFSeWlpRDV1Q0RhaWZicXZka05fRXM1S1hWNVcwaWxPS1pWbkxQQXREV2VLQXVYZlBpdURNM2NyZUt6ZjQtQWkxYmtyTXhrMzB6S2JxOGNrc3FRZEJ3SE4zYmhKaURlN183SU9xMHlkbEJqdGNoNk1vSTlER0l4cXVvUzlUQVV4VlpFLUFYcVFxRnlaWkNrYnFYdTBOYjZsbEtPRjczMWVHSWhpbWNSRDNvV2tnQnNyNFhuZXlxV3NXcUpMZk1GX1p3WjBYZFJzbnZCaTRiRzhhYjBHUUdHZGRYWDc4bUFnZEdSSVdLOVpESnZTa3YwMXBiMTBoakJMMjNGRThuanVTOTdkZm9aMUxNYmlESDU5WDZSMlczNFJmZDA0LWlrTW9oNDhrUnNrX3ZQV0Q3NzVLamVvOHlRVEh4UV9UNnZmTjZkbmtvY0xFZm1FR2Y0Mmtib0xDbUY1VEtUNG5BeWNpR25BWXZsa1E?oc=5",
+      "description": "AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑 台積電ADR摔近5%&nbsp;&nbsp;Yahoo股市",
+      "published": "2026-12-11 07:15",
       "source": "news.google.com",
       "category": "科技"
     },
     {
-      "title": "Meta個人AI助理Muse怎麼用？從取名、連接帳號到設定排程1次看 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMTdmSzRYS1AwaXJmVlFFU2pEVTZZdEVjbFpSd29BdmZjRWdGMW9SeEd5MkR2ZWdzcVpzWXd5T1hTQ1lHdmhkd2lNMlAwTXVhZ1RsOFdJdWRydUd2LWdN0gFkQVVfeXFMTmE0SXc3NXZMU19nTkMyaXNZS3RpUHpHME9oamxncmRQbEN1V3htRm1TRVN0YmJ1TUkzbnZ4ZkVrNG53SzB3UkRJZElsdTd1YVI5VUxDcGkyTkdyMl9IUS1sQlhVNg?oc=5",
-      "description": "Meta個人AI助理Muse怎麼用？從取名、連接帳號到設定排程1次看&nbsp;&nbsp;自由財經",
-      "published": "2026-12-10 09:44",
+      "title": "別再指望Fed救股市！華許一句「沒那麼關注」打破華爾街期待 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QYTlZRy13WmZoVnBCLUZ5MFlRb1B2MHZZS1dkVWQweV9RMEJndGlWVkpITTN1ampzckwyOHM5ZzdRQ0pnU05XTkllZWlkbWc?oc=5",
+      "description": "別再指望Fed救股市！華許一句「沒那麼關注」打破華爾街期待&nbsp;&nbsp;鉅亨網",
+      "published": "2026-12-11 06:21",
       "source": "news.google.com",
-      "category": "科技"
+      "category": "財經"
     },
     {
-      "title": "Meta個人AI助理「Muse」在台上線！首波合作長榮航空、momo、華碩等11家業者 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90cHVmTlcwR0QzTjlYMGhjMGVtZEd1VllXbW15bjd5UUpwZWNxRXBiZE9BWDM2Z1RqOFJuWGxZWXotRkxPNEZIOEdwVnJ0em5jdjF6LVBPYmhCVElRRUNN0gFkQVVfeXFMTXlaQUszNUw3NGdXOV9HM2Fia0lVSExGWnd3bm5XY25URHJZWkpHVFY1a3VJNEhxX1RKN0U5X0R1b184bXoxRzRQdmg5Ul9pR28xSWpLZHJsam5ZbEtDR2ZtMUl2Mg?oc=5",
-      "description": "Meta個人AI助理「Muse」在台上線！首波合作長榮航空、momo、華碩等11家業者&nbsp;&nbsp;自由財經",
-      "published": "2026-12-10 08:30",
+      "title": "2026 TPAC音樂劇人才培訓計畫——音樂執導工作坊 - ● 臺北表演藝術中心●",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtS2hhQ09aRkZTeVpHYTBkdGZLeU5iRHZpLUczSldZR2RrVG9yemRzT21tZk05eW16aDVxTFE1WXFUNWNFbEl2LURR?oc=5",
+      "description": "2026 TPAC音樂劇人才培訓計畫——音樂執導工作坊&nbsp;&nbsp;● 臺北表演藝術中心●",
+      "published": "2026-12-06 16:00",
       "source": "news.google.com",
-      "category": "科技"
-    },
-    {
-      "title": "微軟警告：AI開始用人類看不懂的「神經語言」相互溝通 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSHVMVHA2Y0JlenVyWmg0SUV3VTRQdmJEaU9JNlk1UXJIdXFXSGZTdTlNNEFYZTBVVTR6VzZCb0gxaDFkMy1MVDVQekw0c3c?oc=5",
-      "description": "微軟警告：AI開始用人類看不懂的「神經語言」相互溝通&nbsp;&nbsp;鉅亨網",
-      "published": "2026-12-10 07:51",
-      "source": "news.google.com",
-      "category": "科技"
+      "category": "娛樂"
     }
   ]
 }
